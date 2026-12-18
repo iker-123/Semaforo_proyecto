@@ -8,4 +8,8 @@ public class CambiarEscena : MonoBehaviour
     {
         SceneManager.LoadScene("Gameplay");
     }
+    public void IrMenu()
+    {
+        SceneManager.LoadScene("Menu");
+    }
 }
